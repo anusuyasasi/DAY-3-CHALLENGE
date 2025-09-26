@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>MEDICAL CONTACT FORM</h2>
+
+    <form>
+      <!-- Patient Info -->
+      <div class="section-header">PATIENT INFORMATION</div>
+      <label>Patient's Full Name</label>
+      <input type="text" name="patient_name" required>
+
+      <label>Date of Birth</label>
+      <input type="date" name="dob" required>
+
+      <label>Email Address</label>
+      <input type="email" name="email" required>
+
+      <label>Phone Number</label>
+      <input type="tel" name="phone" required>
+
+      <!-- Emergency Contact -->
+      <div class="section-header">EMERGENCY CONTACT INFORMATION</div>
+      <label>Name</label>
+      <input type="text" name="emergency_name" required>
+
+      <label>Relationship</label>
+      <input type="text" name="relationship" required>
+
+      <label>Phone Number</label>
+      <input type="tel" name="emergency_phone" required>
+
+      <!-- Insurance -->
+      <div class="section-header">INSURANCE INFORMATION</div>
+      <label>Insurance Provider</label>
+      <input type="text" name="insurance_provider" required>
+
+      <label>Policy Number</label>
+      <input type="text" name="policy_number" required>
+
+      <!-- Medical History -->
+      <div class="section-header">MEDICAL HISTORY</div>
+      <p>Have you ever had any of the following conditions?</p>
+      <div class="checkbox-group">
+        <label><input type="checkbox" name="conditions" value="Diabetes"> Diabetes</label>
+        <label><input type="checkbox" name="conditions" value="Hypertension"> Hypertension</label>
+        <label><input type="checkbox" name="conditions" value="Asthma"> Asthma</label>
+        <label><input type="checkbox" name="conditions" value="Cancer"> Cancer</label>
+      </div>
+
+      <label>Other</label>
+      <input type="text" name="other_conditions">
+
+      <label>Do you have any known allergies? If yes, please list:</label>
+      <input type="text" name="allergies">
+
+      <label>Are you taking any medications? If yes, please list:</label>
+      <input type="text" name="medications">
+
+      <!-- Purpose of Visit -->
+      <div class="section-header">PURPOSE OF VISIT</div>
+      <label>Describe your symptoms or reason for this visit:</label>
+      <textarea rows="4" name="purpose" required></textarea>
+
+      <!-- Hospital Contact Us -->
+      <div class="section-header">HOSPITAL CONTACT US</div>
+      <div class="contact-us">
+        <h3>City Health Hospital</h3>
+        <p><strong>Address:</strong> 123 Main Street, New Delhi, India</p>
+        <p><strong>Phone:</strong> +91-9876543210</p>
+        <p><strong>Email:</strong> contact@cityhealthhospital.com</p>
+        <p><strong>Website:</strong> <a href="http://www.cityhealthhospital.com" target="_blank">www.cityhealthhospital.com</a></p>
+      </div>
+
+      <!-- Buttons -->
+      <div class="button-group">
+        <button type="submit" class="send-btn">Send</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
